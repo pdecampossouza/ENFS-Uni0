@@ -1,0 +1,69 @@
+Rule base at t=900 | display threshold=0.00
+Experimental revision: weighted fuzzy logical connectives; parameters (g,u,beta).
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Incremental class-separability weights shared by all rules.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (x1 is Medium; center=-0.139, sigma=0.985, impact=1.000) OR (x2 is High; center=+1.198, sigma=0.985, impact=0.962)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.6658, C1: -0.7267, C2: +1.3926] | coefficient preference: C2
+  Cloud support=31 | recorded class counts=[0, 0, 31] | hidden terms=0
+
+R002
+  IF (x1 is Medium; center=+0.142, sigma=0.985, impact=1.000) AND (x2 is High; center=+1.384, sigma=0.985, impact=0.962)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: -0.3328, C1: -0.4004, C2: +0.7333] | coefficient preference: C2
+  Cloud support=52 | recorded class counts=[0, 0, 52] | hidden terms=0
+
+R003
+  IF (x1 is Medium; center=-0.415, sigma=0.981, impact=1.000) AND (x2 is High; center=+1.341, sigma=0.981, impact=0.962)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: +0.4072, C1: +1.6069, C2: -2.0141] | coefficient preference: C1
+  Cloud support=30 | recorded class counts=[0, 0, 30] | hidden terms=0
+
+R004
+  IF (x1 is High; center=+1.397, sigma=0.986, impact=1.000) AND (x2 is Medium; center=-0.701, sigma=0.986, impact=0.962)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: +0.2527, C1: -2.2854, C2: +2.0326] | coefficient preference: C2
+  Cloud support=22 | recorded class counts=[0, 22, 0] | hidden terms=0
+
+R005
+  IF (x1 is High; center=+1.186, sigma=0.981, impact=1.000) AND (x2 is Medium; center=-0.586, sigma=0.981, impact=0.962)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: +0.4476, C1: +1.8439, C2: -2.2915] | coefficient preference: C1
+  Cloud support=30 | recorded class counts=[0, 30, 0] | hidden terms=0
+
+R006
+  IF (x1 is High; center=+0.986, sigma=0.983, impact=1.000) OR (x2 is Low; center=-0.931, sigma=0.983, impact=0.962)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +0.5366, C1: +1.2269, C2: -1.7634] | coefficient preference: C1
+  Cloud support=35 | recorded class counts=[0, 35, 0] | hidden terms=0
+
+R007
+  IF (x1 is High; center=+1.228, sigma=0.985, impact=1.000) OR (x2 is Low; center=-1.116, sigma=0.985, impact=0.962)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.3540, C1: +0.0803, C2: +0.2737] | coefficient preference: C2
+  Cloud support=20 | recorded class counts=[0, 20, 0] | hidden terms=0
+
+R008
+  IF (x1 is Low; center=-1.299, sigma=0.986, impact=1.000) OR (x2 is Medium; center=-0.370, sigma=0.986, impact=0.962)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.4676, C1: +0.4627, C2: +0.0049] | coefficient preference: C1
+  Cloud support=14 | recorded class counts=[14, 0, 0] | hidden terms=0
+
+R009
+  IF (x1 is Low; center=-1.234, sigma=0.984, impact=1.000) OR (x2 is Low; center=-0.854, sigma=0.984, impact=0.962)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +0.4002, C1: -0.9452, C2: +0.5450] | coefficient preference: C2
+  Cloud support=77 | recorded class counts=[77, 0, 0] | hidden terms=0
+
+R010
+  IF (x1 is Low; center=-1.588, sigma=0.982, impact=1.000) AND (x2 is Medium; center=-0.623, sigma=0.982, impact=0.962)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: -0.1230, C1: -0.4776, C2: +0.6005] | coefficient preference: C2
+  Cloud support=18 | recorded class counts=[18, 0, 0] | hidden terms=0
+
+Bias: [0.42800353337366753, -0.014042636362721435, 0.586039102989065]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.

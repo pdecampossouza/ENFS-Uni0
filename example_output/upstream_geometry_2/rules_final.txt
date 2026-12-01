@@ -1,0 +1,69 @@
+Rule base at t=900 | display threshold=0.00
+Upstream: normalized weighted means, not AND/OR.
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Random fixed feature weights.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (x1 is Low; center=-1.006, sigma=0.990, impact=0.697) ; (x2 is Low; center=-0.886, sigma=0.990, impact=0.094)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +2.9034, C1: -2.8721] | coefficient preference: C0
+  Cloud support=204 | recorded class counts=[172.0, 33.0] | hidden terms=0
+
+R002
+  IF (x1 is High; center=+1.068, sigma=0.991, impact=0.128) ; (x2 is High; center=+1.167, sigma=0.991, impact=0.450)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.8932, C1: +0.9273] | coefficient preference: C1
+  Cloud support=71 | recorded class counts=[20.0, 52.0] | hidden terms=0
+
+R003
+  IF (x1 is High; center=+1.209, sigma=0.991, impact=0.823) ; (x2 is Medium; center=+0.805, sigma=0.991, impact=0.443)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +13.0243, C1: -12.9999] | coefficient preference: C0
+  Cloud support=136 | recorded class counts=[72.0, 65.0] | hidden terms=0
+
+R004
+  IF (x1 is High; center=+0.948, sigma=1.017, impact=0.370) ; (x2 is High; center=+1.594, sigma=1.017, impact=0.470)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -10.1184, C1: +10.1540] | coefficient preference: C1
+  Cloud support=8 | recorded class counts=[0.0, 9.0] | hidden terms=0
+
+R005
+  IF (x1 is High; center=+1.085, sigma=0.991, impact=0.227) ; (x2 is Medium; center=+0.346, sigma=0.991, impact=0.670)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -5.0584, C1: +5.1027] | coefficient preference: C1
+  Cloud support=103 | recorded class counts=[53.0, 51.0] | hidden terms=0
+
+R006
+  IF (x1 is Medium; center=+0.692, sigma=0.987, impact=0.031) ; (x2 is High; center=+0.909, sigma=0.987, impact=0.437)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +7.1497, C1: -7.1243] | coefficient preference: C0
+  Cloud support=61 | recorded class counts=[8.0, 54.0] | hidden terms=0
+
+R007
+  IF (x1 is Medium; center=+0.690, sigma=0.987, impact=0.557) ; (x2 is Medium; center=+0.511, sigma=0.987, impact=0.784)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +4.4023, C1: -4.3725] | coefficient preference: C0
+  Cloud support=21 | recorded class counts=[1.0, 21.0] | hidden terms=0
+
+R008
+  IF (x1 is Medium; center=-0.705, sigma=0.991, impact=0.167) ; (x2 is Low; center=-1.389, sigma=0.991, impact=0.023)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -3.2369, C1: +3.2691] | coefficient preference: C1
+  Cloud support=186 | recorded class counts=[65.0, 122.0] | hidden terms=0
+
+R009
+  IF (x1 is Low; center=-1.275, sigma=0.988, impact=0.161) ; (x2 is Low; center=-1.338, sigma=0.988, impact=0.501)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +2.9848, C1: -2.9506] | coefficient preference: C0
+  Cloud support=24 | recorded class counts=[21.0, 4.0] | hidden terms=0
+
+R010
+  IF (x1 is Low; center=-0.920, sigma=0.989, impact=0.118) ; (x2 is Medium; center=-0.552, sigma=0.989, impact=0.962)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -1.1417, C1: +1.1685] | coefficient preference: C1
+  Cloud support=26 | recorded class counts=[19.0, 8.0] | hidden terms=0
+
+Bias: [-0.570112995712556, 1.5383293247393808]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.

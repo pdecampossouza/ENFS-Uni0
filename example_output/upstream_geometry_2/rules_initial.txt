@@ -1,0 +1,63 @@
+Rule base at t=180 | display threshold=0.00
+Upstream: normalized weighted means, not AND/OR.
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Random fixed feature weights.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (x1 is Low; center=-1.022, sigma=0.997, impact=0.697) ; (x2 is Low; center=-0.888, sigma=0.997, impact=0.094)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +1.2494, C1: -1.1741] | coefficient preference: C0
+  Cloud support=74 | recorded class counts=[75.0, 0.0] | hidden terms=0
+
+R002
+  IF (x1 is High; center=+1.011, sigma=0.995, impact=0.128) ; (x2 is High; center=+1.161, sigma=0.995, impact=0.450)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.7619, C1: +0.8284] | coefficient preference: C1
+  Cloud support=24 | recorded class counts=[0.0, 25.0] | hidden terms=0
+
+R003
+  IF (x1 is High; center=+1.116, sigma=0.990, impact=0.823) ; (x2 is High; center=+0.876, sigma=0.990, impact=0.443)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.9535, C1: +1.0268] | coefficient preference: C1
+  Cloud support=20 | recorded class counts=[0.0, 21.0] | hidden terms=0
+
+R004
+  IF (x1 is High; center=+0.903, sigma=1.057, impact=0.370) ; (x2 is High; center=+1.700, sigma=1.057, impact=0.470)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.9993, C1: +1.0643] | coefficient preference: C1
+  Cloud support=4 | recorded class counts=[0.0, 5.0] | hidden terms=0
+
+R005
+  IF (x1 is High; center=+1.039, sigma=0.998, impact=0.227) ; (x2 is Medium; center=+0.343, sigma=0.998, impact=0.670)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.1623, C1: -0.0878] | coefficient preference: C0
+  Cloud support=14 | recorded class counts=[0.0, 15.0] | hidden terms=0
+
+R006
+  IF (x1 is Medium; center=+0.665, sigma=0.993, impact=0.031) ; (x2 is High; center=+0.880, sigma=0.993, impact=0.437)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.3949, C1: +0.4566] | coefficient preference: C1
+  Cloud support=20 | recorded class counts=[0.0, 21.0] | hidden terms=0
+
+R007
+  IF (x1 is Medium; center=+0.475, sigma=0.986, impact=0.557) ; (x2 is Medium; center=+0.443, sigma=0.986, impact=0.784)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -0.1397, C1: +0.2004] | coefficient preference: C1
+  Cloud support=3 | recorded class counts=[0.0, 4.0] | hidden terms=0
+
+R008
+  IF (x1 is Low; center=-0.978, sigma=0.993, impact=0.167) ; (x2 is Low; center=-1.463, sigma=0.993, impact=0.023)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.5283, C1: -0.4633] | coefficient preference: C0
+  Cloud support=10 | recorded class counts=[11.0, 0.0] | hidden terms=0
+
+R009
+  IF (x1 is Low; center=-1.349, sigma=0.990, impact=0.161) ; (x2 is Low; center=-1.786, sigma=0.990, impact=0.501)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.3150, C1: -0.2757] | coefficient preference: C0
+  Cloud support=1 | recorded class counts=[2.0, 0.0] | hidden terms=0
+
+Bias: [0.5198752710670683, 0.4110428071784974]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.

@@ -1,0 +1,22 @@
+{
+  "variant": "upstream",
+  "scenario": "geometry",
+  "n": 900,
+  "warmup": 180,
+  "classes": 2,
+  "drift": "gradual",
+  "seed": 42,
+  "lambda_ff": 0.99,
+  "max_rules": 10,
+  "connective": "weighted mean",
+  "weighting": "fixed random",
+  "upstream_commit": "9eae7e02da05cfde64d23ad450d77bd288911f22",
+  "accuracy": 0.8708333333333333,
+  "frozen_accuracy": 0.5041666666666667,
+  "last_75_accuracy": 1.0,
+  "initial_rules": 9,
+  "final_rules": 10,
+  "mean_rules": 9.856944444444444,
+  "appeared": 1,
+  "disappeared": 0
+}

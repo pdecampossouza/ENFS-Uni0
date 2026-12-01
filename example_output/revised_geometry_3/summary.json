@@ -1,0 +1,22 @@
+{
+  "variant": "revised",
+  "scenario": "geometry",
+  "n": 900,
+  "warmup": 180,
+  "classes": 3,
+  "drift": "gradual",
+  "seed": 42,
+  "lambda_ff": 0.99,
+  "max_rules": 10,
+  "connective": "endpoints",
+  "weighting": "lofo",
+  "upstream_commit": null,
+  "accuracy": 0.8611111111111112,
+  "frozen_accuracy": 0.4638888888888889,
+  "last_75_accuracy": 1.0,
+  "initial_rules": 10,
+  "final_rules": 10,
+  "mean_rules": 10.0,
+  "appeared": 0,
+  "disappeared": 0
+}

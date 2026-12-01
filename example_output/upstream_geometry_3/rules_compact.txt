@@ -1,0 +1,69 @@
+Rule base at t=900 | display threshold=0.20
+Upstream: normalized weighted means, not AND/OR.
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Random fixed feature weights.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (x1 is Low; center=-1.037, sigma=0.992, impact=0.697)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -1.5988, C1: -1.0675, C2: +2.7364] | coefficient preference: C2
+  Cloud support=101 | recorded class counts=[57.0, 0.0, 45.0] | hidden terms=1
+
+R002
+  IF (x2 is Low; center=-1.006, sigma=0.993, impact=0.450)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +4.5754, C1: -1.0320, C2: -3.4655] | coefficient preference: C0
+  Cloud support=127 | recorded class counts=[55.0, 73.0, 0.0] | hidden terms=1
+
+R003
+  IF (x1 is Medium; center=-0.176, sigma=0.987, impact=0.823) ; (x2 is High; center=+1.226, sigma=0.987, impact=0.443)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -12.7884, C1: +11.7503, C2: +1.1015] | coefficient preference: C1
+  Cloud support=127 | recorded class counts=[0.0, 15.0, 113.0] | hidden terms=0
+
+R004
+  IF (x1 is Low; center=-1.384, sigma=0.987, impact=0.828) ; (x2 is Medium; center=-0.513, sigma=0.987, impact=0.632)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -2.3102, C1: +3.5321, C2: -1.1523] | coefficient preference: C1
+  Cloud support=50 | recorded class counts=[46.0, 0.0, 5.0] | hidden terms=0
+
+R005
+  IF (x2 is Medium; center=-0.538, sigma=0.992, impact=0.683)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +3.1713, C1: +10.3322, C2: -13.4289] | coefficient preference: C1
+  Cloud support=77 | recorded class counts=[20.0, 58.0, 0.0] | hidden terms=1
+
+R006
+  IF (x1 is Medium; center=+0.129, sigma=0.990, impact=0.370) ; (x2 is High; center=+1.495, sigma=0.990, impact=0.470)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +7.0728, C1: -2.3620, C2: -4.6411] | coefficient preference: C0
+  Cloud support=33 | recorded class counts=[0.0, 15.0, 19.0] | hidden terms=0
+
+R007
+  IF (x1 is Low; center=-0.928, sigma=0.992, impact=0.227) ; (x2 is Low; center=-0.705, sigma=0.992, impact=0.670)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +6.0223, C1: -20.8749, C2: +14.9163] | coefficient preference: C2
+  Cloud support=72 | recorded class counts=[40.0, 0.0, 33.0] | hidden terms=0
+
+R008
+  IF (x1 is Low; center=-1.493, sigma=0.987, impact=0.312) ; (x2 is Low; center=-1.001, sigma=0.987, impact=0.832)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +1.2629, C1: +5.6529, C2: -6.8518] | coefficient preference: C1
+  Cloud support=30 | recorded class counts=[26.0, 0.0, 5.0] | hidden terms=0
+
+R009
+  IF (x1 is Medium; center=+0.332, sigma=0.992, impact=0.682)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +8.8905, C1: -4.1496, C2: -4.6654] | coefficient preference: C0
+  Cloud support=91 | recorded class counts=[0.0, 56.0, 36.0] | hidden terms=1
+
+R010
+  IF [all antecedents hidden by display threshold]
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -6.0444, C1: +0.2380, C2: +5.8615] | coefficient preference: C2
+  Cloud support=20 | recorded class counts=[2.0, 19.0, 0.0] | hidden terms=2
+
+Bias: [-0.6495189010911364, 0.23995051233996476, 1.3411971879438291]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.
