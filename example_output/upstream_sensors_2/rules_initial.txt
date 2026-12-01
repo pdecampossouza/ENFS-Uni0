@@ -1,0 +1,69 @@
+Rule base at t=180 | display threshold=0.00
+Upstream: normalized weighted means, not AND/OR.
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Random fixed feature weights.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (Sensor A is Low; center=-0.916, sigma=1.090, impact=0.697) ; (Sensor B is High; center=+1.091, sigma=1.090, impact=0.094) ; (Noise is Medium; center=-0.059, sigma=1.090, impact=0.976)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +1.4179, C1: -1.3348] | coefficient preference: C0
+  Cloud support=4 | recorded class counts=[5.0, 0.0] | hidden terms=0
+
+R002
+  IF (Sensor A is High; center=+0.996, sigma=1.212, impact=0.450) ; (Sensor B is Low; center=-0.981, sigma=1.212, impact=0.371) ; (Noise is High; center=+1.002, sigma=1.212, impact=0.927)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -1.4011, C1: +1.4742] | coefficient preference: C1
+  Cloud support=13 | recorded class counts=[0.0, 14.0] | hidden terms=0
+
+R003
+  IF (Sensor A is High; center=+0.953, sigma=1.222, impact=0.227) ; (Sensor B is Low; center=-1.000, sigma=1.222, impact=0.555) ; (Noise is Low; center=-0.544, sigma=1.222, impact=0.064)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -1.8633, C1: +1.9417] | coefficient preference: C1
+  Cloud support=23 | recorded class counts=[0.0, 24.0] | hidden terms=0
+
+R004
+  IF (Sensor A is Low; center=-1.031, sigma=1.204, impact=0.355) ; (Sensor B is Medium; center=-0.833, sigma=1.204, impact=0.971) ; (Noise is Low; center=-0.651, sigma=1.204, impact=0.893)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.6125, C1: -0.5242] | coefficient preference: C0
+  Cloud support=14 | recorded class counts=[15.0, 0.0] | hidden terms=0
+
+R005
+  IF (Sensor A is Low; center=-1.123, sigma=1.198, impact=0.044) ; (Sensor B is High; center=+1.134, sigma=1.198, impact=0.154) ; (Noise is High; center=+1.128, sigma=1.198, impact=0.683)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.4839, C1: -0.4132] | coefficient preference: C0
+  Cloud support=7 | recorded class counts=[8.0, 0.0] | hidden terms=0
+
+R006
+  IF (Sensor A is Low; center=-0.984, sigma=1.211, impact=0.370) ; (Sensor B is Low; center=-0.965, sigma=1.211, impact=0.470) ; (Noise is High; center=+0.895, sigma=1.211, impact=0.189)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +2.3130, C1: -2.2307] | coefficient preference: C0
+  Cloud support=10 | recorded class counts=[11.0, 0.0] | hidden terms=0
+
+R007
+  IF (Sensor A is High; center=+0.957, sigma=1.223, impact=0.670) ; (Sensor B is High; center=+1.124, sigma=1.223, impact=0.437) ; (Noise is Medium; center=+0.323, sigma=1.223, impact=0.833)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: -2.9871, C1: +3.0758] | coefficient preference: C1
+  Cloud support=28 | recorded class counts=[0.0, 29.0] | hidden terms=0
+
+R008
+  IF (Sensor A is Low; center=-0.955, sigma=1.219, impact=0.765) ; (Sensor B is High; center=+1.058, sigma=1.219, impact=0.635) ; (Noise is Low; center=-1.506, sigma=1.219, impact=0.554)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.7357, C1: -0.6655] | coefficient preference: C0
+  Cloud support=8 | recorded class counts=[9.0, 0.0] | hidden terms=0
+
+R009
+  IF (Sensor A is Low; center=-1.081, sigma=1.225, impact=0.462) ; (Sensor B is High; center=+0.952, sigma=1.225, impact=0.161) ; (Noise is Medium; center=-0.463, sigma=1.225, impact=0.501)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.6680, C1: -0.6163] | coefficient preference: C0
+  Cloud support=12 | recorded class counts=[12.0, 0.0] | hidden terms=0
+
+R010
+  IF (Sensor A is Low; center=-0.980, sigma=1.227, impact=0.202) ; (Sensor B is Low; center=-0.948, sigma=1.227, impact=0.306) ; (Noise is Medium; center=+0.064, sigma=1.227, impact=0.579)
+  AGGREGATION: normalized weighted mean; stored operator parameters inactive
+  THEN score coefficients [C0: +0.0249, C1: +0.0082] | coefficient preference: C0
+  Cloud support=10 | recorded class counts=[10.0, 0.0] | hidden terms=0
+
+Bias: [0.5221710528669349, 0.40464536314760347]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.

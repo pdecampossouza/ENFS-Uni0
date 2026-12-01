@@ -1,0 +1,22 @@
+{
+  "variant": "revised",
+  "scenario": "sensors",
+  "n": 900,
+  "warmup": 180,
+  "classes": 2,
+  "drift": "gradual",
+  "seed": 42,
+  "lambda_ff": 0.99,
+  "max_rules": 10,
+  "connective": "endpoints",
+  "weighting": "lofo",
+  "upstream_commit": null,
+  "accuracy": 0.95,
+  "frozen_accuracy": 0.7527777777777778,
+  "last_75_accuracy": 1.0,
+  "initial_rules": 3,
+  "final_rules": 10,
+  "mean_rules": 9.955555555555556,
+  "appeared": 88,
+  "disappeared": 81
+}

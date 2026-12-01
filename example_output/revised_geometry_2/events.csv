@@ -1,0 +1,15 @@
+t,rule_id,event
+180,1,appeared
+180,2,appeared
+180,3,appeared
+180,4,appeared
+180,5,appeared
+180,6,appeared
+181,7,appeared
+191,8,appeared
+212,9,appeared
+216,10,appeared
+235,11,appeared
+235,7,disappeared
+238,12,appeared
+238,10,disappeared

@@ -1,0 +1,27 @@
+Rule base at t=180 | display threshold=0.00
+Experimental revision: weighted fuzzy logical connectives; parameters (g,u,beta).
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Incremental class-separability weights shared by all rules.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (Sensor A is Low; center=-1.044, sigma=0.451, impact=1.000) AND (Sensor B is Low; center=-0.899, sigma=0.451, impact=0.007) AND (Noise is Low; center=-1.217, sigma=0.451, impact=0.000)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: +0.5999, C1: -0.5999] | coefficient preference: C0
+  Cloud support=10 | recorded class counts=[10, 0] | hidden terms=0
+
+R002
+  IF (Sensor A is High; center=+1.028, sigma=0.339, impact=1.000) OR (Sensor B is High; center=+1.184, sigma=0.339, impact=0.007) OR (Noise is Medium; center=+0.133, sigma=0.339, impact=0.000)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.1444, C1: +0.1444] | coefficient preference: C1
+  Cloud support=15 | recorded class counts=[0, 15] | hidden terms=0
+
+R003
+  IF (Sensor A is High; center=+0.875, sigma=0.391, impact=1.000) OR (Sensor B is Medium; center=+0.925, sigma=0.391, impact=0.007) OR (Noise is Low; center=-1.298, sigma=0.391, impact=0.000)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.3651, C1: +0.3651] | coefficient preference: C1
+  Cloud support=8 | recorded class counts=[0, 8] | hidden terms=0
+
+Bias: [0.4539408023747432, 0.5460591976252568]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.

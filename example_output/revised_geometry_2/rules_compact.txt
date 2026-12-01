@@ -1,0 +1,69 @@
+Rule base at t=900 | display threshold=0.20
+Experimental revision: weighted fuzzy logical connectives; parameters (g,u,beta).
+Low/Medium/High are descriptive labels from fixed initial terciles; numeric Gaussian parameters are authoritative.
+Incremental class-separability weights shared by all rules.
+Signed consequent coefficients are not probabilities; class counts are descriptive, not model scores.
+Coordinates standardized using warm-up data only.
+
+R001
+  IF (x1 is Medium; center=+0.780, sigma=0.984, impact=1.000) AND (x2 is High; center=+0.973, sigma=0.984, impact=0.756)
+  AGGREGATION: AND; (g,u,beta)=[0.0, 1.0, 0.0]
+  THEN score coefficients [C0: +0.1225, C1: -0.1225] | coefficient preference: C0
+  Cloud support=63 | recorded class counts=[0.0, 63.0] | hidden terms=0
+
+R002
+  IF (x1 is High; center=+1.091, sigma=0.985, impact=1.000) OR (x2 is High; center=+1.318, sigma=0.985, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +2.6836, C1: -2.6836] | coefficient preference: C0
+  Cloud support=30 | recorded class counts=[0.0, 30.0] | hidden terms=0
+
+R003
+  IF (x1 is Low; center=-1.155, sigma=0.988, impact=1.000) OR (x2 is Medium; center=-0.752, sigma=0.988, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +6.0161, C1: -6.0161] | coefficient preference: C0
+  Cloud support=44 | recorded class counts=[44.0, 0.0] | hidden terms=0
+
+R004
+  IF (x1 is Medium; center=-0.793, sigma=0.986, impact=1.000) OR (x2 is Low; center=-1.154, sigma=0.986, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -6.0492, C1: +6.0492] | coefficient preference: C1
+  Cloud support=52 | recorded class counts=[52.0, 0.0] | hidden terms=0
+
+R005
+  IF (x1 is Medium; center=-0.906, sigma=0.988, impact=1.000) OR (x2 is Low; center=-1.540, sigma=0.988, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +5.5305, C1: -5.5305] | coefficient preference: C0
+  Cloud support=44 | recorded class counts=[44.0, 0.0] | hidden terms=0
+
+R006
+  IF (x1 is Low; center=-1.298, sigma=0.987, impact=1.000) OR (x2 is Low; center=-1.065, sigma=0.987, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -3.5408, C1: +3.5408] | coefficient preference: C1
+  Cloud support=42 | recorded class counts=[42.0, 0.0] | hidden terms=0
+
+R008
+  IF (x1 is High; center=+1.053, sigma=0.984, impact=1.000) OR (x2 is Medium; center=+0.549, sigma=0.984, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.7480, C1: +0.7480] | coefficient preference: C1
+  Cloud support=63 | recorded class counts=[0.0, 63.0] | hidden terms=0
+
+R009
+  IF (x1 is Medium; center=+0.702, sigma=0.987, impact=1.000) OR (x2 is Medium; center=+0.658, sigma=0.987, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -0.7164, C1: +0.7164] | coefficient preference: C1
+  Cloud support=18 | recorded class counts=[0.0, 18.0] | hidden terms=0
+
+R011
+  IF (x1 is Medium; center=-0.856, sigma=0.984, impact=1.000) OR (x2 is Low; center=-0.854, sigma=0.984, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: -1.8905, C1: +1.8905] | coefficient preference: C1
+  Cloud support=31 | recorded class counts=[31.0, 0.0] | hidden terms=0
+
+R012
+  IF (x1 is Low; center=-0.969, sigma=0.985, impact=1.000) OR (x2 is Medium; center=-0.524, sigma=0.985, impact=0.756)
+  AGGREGATION: OR; (g,u,beta)=[0.0, 1.0, 1.0]
+  THEN score coefficients [C0: +0.5275, C1: -0.5275] | coefficient preference: C0
+  Cloud support=14 | recorded class counts=[14.0, 0.0] | hidden terms=0
+
+Bias: [-0.5169766786401783, 1.5169766786401815]
+Display filtering does not change model predictions. MIXED denotes a region-dependent operator, not a fixed Boolean expression.
