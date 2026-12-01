@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the original ENFS-Uni0 article and the upstream library when appropriate."
+title: "ENFS-Uni0 Interpretability Playground (experimental candidate)"
+version: 0.1.0
+# Software authorship and license are subject to maintainer confirmation.
+authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+preferred-citation:
+  type: article
+  title: "An evolving neuro-fuzzy system based on uni-nullneurons with advanced interpretability capabilities"
+  authors:
+    - family-names: de Campos Souza
+      given-names: Paulo Vitor
+    - family-names: Lughofer
+      given-names: Edwin
+  journal: Neurocomputing
+  volume: 451
+  start: 231
+  end: 251
+  year: 2021
+  doi: 10.1016/j.neucom.2021.04.065

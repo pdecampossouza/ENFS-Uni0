@@ -1,0 +1,3 @@
+-r requirements.txt
+# Exact source revision used as the comparison reference.
+evolvingfuzzysystems @ git+https://github.com/kaikerochaalves/evolvingfuzzysystems.git@9eae7e02da05cfde64d23ad450d77bd288911f22
